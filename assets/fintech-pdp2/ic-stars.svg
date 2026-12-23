@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="ic_m_multicolor_fintech_stars">
+<path id="Vector" d="M7.13167 2.53666C7.29612 2.20776 7.63228 2 8 2C8.36772 2 8.70388 2.20776 8.86833 2.53666C9.32878 3.45757 9.7095 4.8075 10.451 5.549C11.1925 6.2905 12.5424 6.67122 13.4633 7.13167C13.7922 7.29612 14 7.63228 14 8C14 8.36772 13.7922 8.70388 13.4633 8.86833C12.5424 9.32878 11.1925 9.7095 10.451 10.451C9.7095 11.1925 9.32878 12.5424 8.86833 13.4633C8.70388 13.7922 8.36772 14 8 14C7.63228 14 7.29612 13.7922 7.13167 13.4633C6.67122 12.5424 6.2905 11.1925 5.549 10.451C4.8075 9.7095 3.45757 9.32878 2.53666 8.86833C2.20776 8.70388 2 8.36772 2 8C2 7.63228 2.20776 7.29612 2.53666 7.13167C3.45757 6.67122 4.8075 6.2905 5.549 5.549C6.2905 4.8075 6.67122 3.45757 7.13167 2.53666Z" fill="url(#paint0_linear_0_618)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_618" x1="2" y1="2" x2="14" y2="14" gradientUnits="userSpaceOnUse">
+<stop stop-color="#25EB97"/>
+<stop offset="0.234375" stop-color="#23E19D"/>
+<stop offset="0.505208" stop-color="#56C2FF"/>
+<stop offset="0.744792" stop-color="#569EFF"/>
+<stop offset="1" stop-color="#567BFF"/>
+</linearGradient>
+</defs>
+</svg>

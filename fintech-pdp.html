@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Отель Ski Inn Hotel Rosa Khutor, 4*</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap');
+
+:root{
+  --text-primary:#070707;
+  --text-secondary:#001a3499;
+  --text-inverted:#f5f7fa;
+  --accent:#005bff;
+  --marketing:#5b51de;
+  --positive:#10c44c;
+  --bg-primary:#f5f7fa;
+  --bg-secondary:#0030780a;
+  --graphic-neutral:#ccd6e499;
+  --font:'Onest',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scrollbar-gutter:stable;}
+html,body{background:#f5f7fa;}
+body{font-family:var(--font);color:var(--text-primary);overflow-x:auto;-webkit-font-smoothing:antialiased;}
+img{display:block;}
+button{font-family:var(--font);border:0;background:none;cursor:pointer;}
+button:focus:not(:focus-visible),[role="button"]:focus:not(:focus-visible){outline:none;}
+
+.page{width:1472px;margin:0 auto;background:#f5f7fa;min-height:1140px;}
+
+/* ---------- Header ---------- */
+.site-header{height:76px;background:linear-gradient(-2.58deg,#82a2f6 -5.7%,#5b51de 100.5%);border-radius:0 0 24px 24px;}
+.header-inner{display:flex;justify-content:space-between;align-items:center;height:76px;padding:0 28px;}
+.header-left{display:flex;align-items:center;gap:32px;}
+.logo{display:flex;align-items:center;gap:10px;height:32px;}
+.logo-icon-wrap{position:relative;width:32px;height:32px;flex-shrink:0;}
+.logo-icon-wrap .li-bg{position:absolute;inset:0;width:100%;height:100%;}
+.logo-icon-wrap .li-photo{position:absolute;top:15.76%;right:17.47%;bottom:12.96%;left:11.25%;overflow:hidden;border-radius:2px;}
+.logo-icon-wrap .li-photo img{width:100%;height:100%;object-fit:cover;}
+.logo-word{height:32.41px;width:71.23px;}
+.top-nav{display:flex;align-items:center;gap:24px;height:20px;}
+.tn-item{font-size:14px;font-weight:600;line-height:20px;color:#ffffff99;white-space:nowrap;}
+.tn-item.active{color:#f5f7fa;}
+.header-right{display:flex;align-items:center;gap:12px;}
+.pill-group{display:flex;align-items:center;gap:20px;height:44px;padding:0 12px;border-radius:60px;background:rgba(255,255,255,.16);}
+.pill-item{display:flex;align-items:center;gap:4px;height:24px;font-size:14px;font-weight:600;line-height:20px;color:#ffffff99;white-space:nowrap;}
+.pill-item img{width:24px;height:24px;}
+.user-area{position:relative;width:198px;height:44px;}
+.user-pill{position:absolute;inset:0;display:flex;align-items:center;gap:8px;padding:0 12px;border-radius:60px;background:rgba(255,255,255,.16);}
+.miles-badge{display:flex;align-items:center;gap:4px;height:24px;padding:0 8px 0 4px;border-radius:60px;background:#5b51de;font-size:14px;font-weight:600;color:#f5f7fa;}
+.miles-badge img{width:16px;height:16px;}
+.user-sep{width:1px;height:24px;background:#ccccdd99;}
+.ultra-badge{display:flex;align-items:center;height:24px;padding:0 8px;border-radius:60px;background:linear-gradient(119.4deg,#070707 7.35%,#9bf050 274.43%);font-size:14px;font-weight:600;color:#9bf050;}
+.user-avatar{position:absolute;left:150px;top:-2px;width:48px;height:48px;border-radius:60px;border:2px solid #9bf050;overflow:hidden;}
+.user-avatar img{position:absolute;top:-5.57%;left:-45.15%;width:188.89%;height:115.91%;max-width:none;}
+
+/* ---------- Layout ---------- */
+.content{padding:16px 28px 0;}
+.breadcrumbs{display:flex;align-items:center;gap:8px;height:20px;font-size:14px;font-weight:700;line-height:20px;}
+.breadcrumbs .lnk{color:var(--text-secondary);white-space:nowrap;}
+.breadcrumbs .dot{color:#070707;}
+.breadcrumbs .group{display:flex;align-items:center;gap:6px;}
+.columns{display:flex;gap:12px;margin-top:16px;align-items:flex-start;}
+.col-main{width:1032px;display:flex;flex-direction:column;gap:16px;}
+.col-side{width:372px;display:flex;flex-direction:column;}
+
+/* ---------- Main card ---------- */
+.main-card{background:#fff;border-radius:24px;padding:8px 8px 20px;height:496px;}
+.gallery{display:flex;gap:4px;height:360px;border-radius:16px;overflow:hidden;}
+.gallery-big{position:relative;width:490px;height:360px;border-radius:2px;overflow:hidden;flex-shrink:0;background:#d9d9d9;}
+.gallery-big .big-img{position:absolute;left:0;top:0;width:536px;height:484px;max-width:none;}
+.gallery-actions{position:absolute;left:12px;top:12px;display:flex;gap:4px;}
+.icon-btn{width:32px;height:32px;border-radius:10px;background:#f5f7fa;display:flex;align-items:center;justify-content:center;}
+.icon-btn img{width:16px;height:16px;}
+.gallery-grid{flex:1;display:flex;flex-direction:column;gap:4px;min-width:0;}
+.g-row{flex:1;display:flex;gap:4px;min-height:0;}
+.g-cell{flex:1;position:relative;border-radius:2px;overflow:hidden;min-width:0;}
+.g-cell img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.g-overlay{position:absolute;left:1px;top:1px;width:280px;height:177px;background:#001a3466;}
+.g-count{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#f5f7fa;}
+.g-count .n{font-size:27px;font-weight:700;line-height:32px;}
+.g-count .c{font-size:20px;font-weight:700;line-height:24px;}
+.title-block{display:flex;gap:24px;margin-top:20px;padding:0 16px;}
+.badges{display:flex;align-items:flex-start;gap:4px;height:20px;}
+.badge{display:flex;align-items:center;gap:2px;height:20px;border-radius:6px;padding:2px 4px;font-size:12px;font-weight:600;line-height:16px;white-space:nowrap;}
+.badge.sale{background:#f1117e;color:#fff;padding:2px;}
+.badge .b-label{padding:0 2px;}
+.badge.purple{background:#5b51de14;color:#5b51de;padding:2px 2px 2px 4px;}
+.badge.blue{background:#0096ff14;color:#005bff;padding:2px 2px 2px 4px;}
+.badge img{width:16px;height:16px;}
+.hotel-name{margin-top:8px;font-size:27px;font-weight:700;line-height:32px;letter-spacing:0;}
+.rating{display:flex;align-items:center;margin-top:8px;height:20px;}
+.rate-badge{display:flex;align-items:center;height:20px;padding:2px 6px;border-radius:6px;background:#10c44c;color:#fff;font-size:12px;font-weight:600;line-height:16px;}
+.reviews-badge{display:flex;align-items:center;gap:4px;height:24px;padding:2px 8px 2px 6px;border-radius:8px;background:#fff;font-size:14px;font-weight:600;line-height:20px;color:var(--text-secondary);}
+.reviews-badge img{width:16px;height:16px;}
+
+/* ---------- Rooms ---------- */
+.rooms-card{background:#fff;border-radius:24px;padding:24px 0;}
+.rooms-head{padding:0 24px;}
+.rooms-head h2{font-size:27px;font-weight:700;line-height:32px;padding-bottom:16px;}
+.rooms-tags{display:flex;gap:8px;}
+.rtag{display:flex;align-items:center;height:32px;padding:0 12px;border-radius:8px;background:var(--bg-secondary);font-size:14px;line-height:20px;color:var(--text-primary);white-space:nowrap;}
+.rooms-list{padding:0 24px;margin-top:24px;display:flex;flex-direction:column;gap:24px;}
+.room{display:flex;gap:24px;}
+.room-media{width:290px;flex-shrink:0;display:flex;flex-direction:column;gap:4px;}
+.room-photo{position:relative;width:290px;height:198px;border-radius:16px;overflow:hidden;background:#fff;}
+.room-photo img{position:absolute;left:-85px;top:-44px;width:458px;height:286px;max-width:none;}
+.ugc-row{display:flex;gap:2px;}
+.ugc{position:relative;width:56px;height:56px;border-radius:16px;overflow:hidden;background:var(--bg-secondary);flex-shrink:0;}
+.ugc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.ugc .paranja{position:absolute;inset:0;backdrop-filter:blur(5px);background:#0030780a;}
+.ugc .more{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:20px;font-weight:700;line-height:24px;}
+.room-info{flex:1;display:flex;flex-direction:column;gap:12px;min-width:0;}
+.room-title-row{display:flex;align-items:flex-end;gap:8px;}
+.room-title-row h3{flex:1;font-size:20px;font-weight:700;line-height:24px;color:var(--text-primary);}
+.more-link{font-size:14px;font-weight:600;line-height:20px;color:#005bff;white-space:nowrap;}
+.room-sub{margin-top:8px;font-size:14px;line-height:20px;color:var(--text-secondary);}
+.room-tags{display:flex;gap:8px;}
+.rbadge{display:flex;align-items:center;gap:4px;height:24px;padding:2px 8px;border-radius:8px;background:var(--bg-secondary);font-size:14px;font-weight:600;line-height:20px;color:var(--text-secondary);white-space:nowrap;}
+.rbadge img{width:16px;height:16px;}
+.tariffs{display:flex;flex-direction:column;gap:12px;}
+.tariff{background:#f5f7fa;border-radius:16px;padding:16px;display:flex;justify-content:space-between;align-items:flex-start;}
+.t-lines{width:290px;display:flex;flex-direction:column;gap:4px;}
+.t-line{display:flex;align-items:center;gap:4px;height:20px;font-size:14px;line-height:20px;color:var(--text-primary);white-space:nowrap;}
+.t-line img{width:16px;height:16px;flex-shrink:0;}
+.t-right{width:323px;display:flex;justify-content:space-between;align-items:flex-start;}
+.t-price-col{width:138px;display:flex;flex-direction:column;gap:4px;}
+.t-price{display:flex;align-items:center;}
+.t-price .now{font-size:20px;font-weight:700;line-height:24px;color:#5b51de;white-space:nowrap;}
+.old{position:relative;margin-left:4px;padding-top:4px;font-size:14px;font-weight:600;line-height:20px;color:#99a3ae;white-space:nowrap;}
+.old img{position:absolute;left:0;right:0;top:11px;width:100%;height:2px;}
+.cashback{display:flex;align-items:center;gap:2px;height:20px;border-radius:6px;background:#0096ff14;padding:2px 2px 2px 4px;}
+.cashback .cb-text{padding:0 2px;font-size:12px;font-weight:600;line-height:16px;white-space:nowrap;
+  background-image:linear-gradient(165.62deg,#12f15e -2.05%,#37d8b5 24.99%,#56c2ff 47.91%,#567bff 100%),linear-gradient(90deg,#00c2c2 0%,#14ec5c 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;}
+.cashback img{width:16px;height:16px;}
+.choose-btn{width:100px;height:32px;border-radius:8px;background:#005bff;color:#fff;font-size:14px;font-weight:600;line-height:20px;}
+.rooms-line{width:100%;height:4px;}
+
+/* ---------- Sale block ---------- */
+.sale-card{background:#fff;border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:12px;height:340px;}
+.price-row{display:flex;align-items:center;gap:8px;height:40px;}
+.price-card-badge{display:flex;align-items:baseline;gap:2px;height:36px;padding:2px 8px;border-radius:8px;background:#5b51de;flex-shrink:0;}
+.price-card-badge .pfx{font-size:16px;font-weight:600;line-height:24px;color:#f5f7fa;padding-top:4px;}
+.price-card-badge .val{font-size:27px;font-weight:700;line-height:32px;color:#f5f7fa;white-space:nowrap;}
+.price-note{flex:1;font-size:14px;line-height:20px;color:var(--text-primary);min-width:0;}
+.price-chev{align-self:stretch;display:flex;align-items:flex-end;padding-bottom:7px;}
+.price-chev img{width:16px;height:16px;}
+.price-nocard{display:flex;align-items:center;gap:8px;height:24px;}
+.price-nocard .np{font-size:20px;font-weight:700;line-height:24px;color:var(--text-secondary);}
+.price-nocard .nn{font-size:14px;line-height:20px;color:var(--text-secondary);}
+.price-action{display:flex;align-items:center;gap:4px;height:42px;padding:0 12px;border-radius:12px;background:var(--bg-primary);}
+.price-action img{width:16px;height:16px;}
+.price-action span{font-size:14px;line-height:18px;color:var(--text-primary);white-space:nowrap;}
+.sale-cells{background:var(--bg-primary);border-radius:16px;padding:4px 0;}
+.sale-cell{display:flex;align-items:center;height:44px;padding:0 20px 0 16px;}
+.sale-cell span{flex:1;font-size:16px;line-height:20px;color:var(--text-primary);}
+.sale-cell img{width:24px;height:24px;}
+.sale-sep{height:1px;background:#0000000d;}
+.a2c{height:56px;border-radius:16px;background:#005bff;color:#fff;font-size:16px;font-weight:600;line-height:24px;width:100%;}
+
+/* ---------- Fintech widget (interactive) ---------- */
+.fintech{display:flex;gap:6px;margin-top:12px;height:102px;}
+.f-card{flex:1;background:#fff;border-radius:20px;padding:12px;display:flex;flex-direction:column;min-width:0;cursor:pointer;}
+.f-text{position:relative;display:flex;flex-direction:column;gap:2px;padding-right:24px;}
+.f-title{font-size:14px;font-weight:600;line-height:16px;color:var(--text-primary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.f-sub{font-size:14px;line-height:20px;color:var(--text-secondary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.f-icon{position:absolute;right:-2px;top:-2px;width:24px;height:24px;}
+.f-btn{margin-top:8px;height:32px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;line-height:20px;width:100%;}
+.f-btn-purple{background:#5b51de;color:#fff;}
+.f-btn-gray{background:var(--bg-secondary);color:var(--text-primary);}
+
+/* ---------- Map ---------- */
+.map-card{background:#fff;border-radius:24px;padding:8px 8px 24px;margin-top:12px;height:312px;}
+.map-view{position:relative;height:152px;border-radius:16px;overflow:hidden;background:#d9d9d9;}
+.map-view .map-img{position:absolute;top:-43.05%;left:10.69%;width:100%;height:174.26%;max-width:none;}
+.map-view .map-pin{position:absolute;left:156px;top:48px;width:32px;height:32px;}
+.map-badge{position:absolute;left:95px;top:80px;display:flex;align-items:center;height:24px;padding:2px 8px;border-radius:8px;background:#070707;color:#f5f7fa;font-size:14px;font-weight:600;line-height:20px;box-shadow:0 4px 8px #001a3429;white-space:nowrap;}
+.map-info{padding:0 16px;margin-top:16px;}
+.map-addr{display:flex;align-items:center;gap:8px;height:24px;}
+.map-addr span{flex:1;font-size:16px;font-weight:600;line-height:24px;color:var(--text-primary);}
+.map-addr img{width:20px;height:20px;}
+.map-lines{margin-top:8px;display:flex;flex-direction:column;gap:4px;}
+.map-line{display:flex;align-items:center;gap:4px;height:24px;}
+.map-line img{width:16px;height:16px;flex-shrink:0;}
+.map-line span{flex:1;font-size:14px;line-height:16px;color:var(--text-secondary);}
+.map-line b{font-weight:400;font-size:14px;line-height:20px;color:var(--text-primary);white-space:nowrap;}
+
+/* ---------- Reviews cell ---------- */
+.reviews{background:#fff;border-radius:24px;height:76px;display:flex;align-items:center;padding:0 16px 0 20px;margin-top:12px;}
+.reviews .r-t{font-size:16px;font-weight:600;line-height:24px;color:var(--text-primary);}
+.reviews .r-t b{font-weight:600;color:var(--text-secondary);}
+.r-right{margin-left:auto;display:flex;align-items:center;gap:8px;}
+.r-badge{display:flex;align-items:center;height:24px;padding:2px 8px;border-radius:8px;background:#10c44c;color:#fff;font-size:14px;font-weight:600;line-height:20px;}
+.r-right img{width:24px;height:24px;}
+.side-tab{align-self:flex-end;width:85px;height:26px;background:var(--bg-primary);}
+
+/* ---------- Modal ---------- */
+.overlay{position:fixed;inset:0;background:rgba(0,26,52,.5);display:flex;align-items:center;justify-content:center;z-index:100;}
+.overlay[hidden]{display:none;}
+.modal{position:relative;width:600px;background:#fff;border-radius:32px;padding:44px;overflow:hidden;}
+.modal-close{position:absolute;right:16px;top:16px;width:32px;height:32px;border-radius:16px;background:#ccd6e466;display:flex;align-items:center;justify-content:center;}
+.modal-close img{width:16px;height:16px;}
+.modal-title{padding-top:12px;font-size:32px;font-weight:700;line-height:36px;color:var(--text-primary);}
+.modal-tabs{display:flex;gap:6px;margin-top:16px;}
+.mtab{display:flex;align-items:center;height:32px;padding:0 12px;border-radius:16px;background:var(--bg-primary);font-size:14px;font-weight:500;line-height:16px;color:var(--text-primary);}
+.mtab.active{background:#070707;color:#f5f7fa;}
+.modal-body{position:relative;margin-top:4px;padding-bottom:4px;}
+.progress-pane{padding:8px 0;}
+.p-box{background:var(--bg-primary);border-radius:16px;padding:16px;}
+.p-title{font-size:16px;font-weight:700;line-height:20px;color:var(--text-primary);}
+.p-scheme{display:flex;gap:6px;margin-top:8px;align-items:flex-start;}
+.p-col.today{width:57px;flex-shrink:0;display:flex;flex-direction:column;gap:8px;}
+.p-col.after{flex:1;display:flex;flex-direction:column;gap:8px;min-width:0;}
+.bar{display:block;height:6px;border-radius:8px;}
+.bar.green{background:#10c44c;width:100%;}
+.bar.gray{background:var(--graphic-neutral);}
+.bars{display:flex;gap:8px;}
+.bars .bar{flex:1;min-width:0;}
+.p-labels{display:flex;flex-direction:column;gap:2px;padding-left:4px;}
+.p-col.today .p-labels{padding-left:0;}
+.p-num{font-size:16px;line-height:20px;color:var(--text-primary);white-space:nowrap;}
+.p-cap{font-size:14px;line-height:16px;color:var(--text-secondary);white-space:nowrap;}
+.bullets-wrap{position:relative;margin-top:4px;}
+.bullets{position:relative;z-index:2;background:var(--bg-primary);border-radius:16px;padding:12px 16px 12px 8px;display:flex;flex-direction:column;gap:8px;}
+.bullets ul{list-style:disc;padding-left:21px;width:343px;}
+.bullets li{font-size:14px;line-height:20px;color:var(--text-primary);padding:2px 0;}
+.card-visual{position:absolute;left:336px;top:-79px;width:176px;height:159px;overflow:hidden;border-bottom-right-radius:16px;pointer-events:none;}
+.card-visual .cv-a{position:absolute;left:-22.1px;top:-67.94px;width:150.269px;height:217.88px;display:flex;align-items:center;justify-content:center;}
+.card-visual .cv-a-inner{flex-shrink:0;transform:rotate(2.2deg);width:142.221px;height:212.582px;position:relative;overflow:hidden;}
+.card-visual .cv-a-inner img{position:absolute;left:0;top:0;width:239.27%;height:160.07%;max-width:none;}
+.card-visual .cv-b{position:absolute;left:-27px;top:-69px;width:293px;height:350.781px;display:flex;align-items:center;justify-content:center;}
+.card-visual .cv-b-inner{flex-shrink:0;transform:rotate(2.2deg);width:280.155px;height:340.287px;}
+.card-visual .cv-b-inner img{width:100%;height:100%;object-fit:cover;}
+.buble-visual{position:absolute;left:336px;top:-79px;width:176px;height:159px;overflow:hidden;border-bottom-right-radius:16px;pointer-events:none;}
+.buble-visual .bv-box{position:absolute;left:26.48px;top:19px;width:177.583px;height:175.348px;display:flex;align-items:center;justify-content:center;}
+.buble-visual .bv-inner{flex-shrink:0;transform:rotate(-8deg);width:157.562px;height:154.936px;}
+.buble-visual .bv-inner img{width:100%;height:100%;object-fit:cover;object-position:bottom;}
+.modal-cta{margin-top:16px;height:56px;border-radius:16px;width:100%;font-size:16px;font-weight:600;line-height:24px;}
+.cta-credit{background:#5b51de;color:#fff;}
+.cta-inst{background:#ffd540;color:#070707;}
+.modal[data-state="credit"] .pane-inst{display:none;}
+.modal[data-state="installment"] .pane-credit{display:none;}
+
+/* ---------- Animations ---------- */
+@keyframes overlayIn{from{opacity:0}to{opacity:1}}
+@keyframes modalIn{from{opacity:0;transform:translateY(28px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes cellIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fillBar{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes unwrap{from{clip-path:inset(0 0 0 0)}to{clip-path:inset(-200px -40px 0 -40px)}}
+@keyframes cardRise{from{transform:translateY(120px)}to{transform:none}}
+.overlay{animation:overlayIn .25s ease both;}
+.modal{animation:modalIn .4s cubic-bezier(.2,.8,.3,1) both;}
+.modal .bullets ul{opacity:0;animation:cellIn .45s cubic-bezier(.2,.8,.3,1) both;}
+.modal .bullets ul:nth-of-type(1){animation-delay:.18s;}
+.modal .bullets ul:nth-of-type(2){animation-delay:.32s;}
+.modal .bar{clip-path:inset(0 100% 0 0);animation:fillBar .7s cubic-bezier(.2,.8,.3,1) both;}
+.modal .p-col.today .bar{animation-delay:.2s;}
+.modal .bars .bar:nth-child(1){animation-delay:.38s;}
+.modal .bars .bar:nth-child(2){animation-delay:.46s;}
+.modal .bars .bar:nth-child(3){animation-delay:.55s;}
+.modal .bars .bar:nth-child(4){animation-delay:.64s;}
+.modal .bars .bar:nth-child(5){animation-delay:.73s;}
+.modal .bars .bar:nth-child(6){animation-delay:.81s;}
+.pane-clip{position:absolute;inset:0;z-index:3;pointer-events:none;animation:unwrap .75s cubic-bezier(.22,.9,.3,1) .2s both;}
+.card-visual,.buble-visual{animation:cardRise .75s cubic-bezier(.22,.9,.3,1) .2s both;}
+@media (prefers-reduced-motion:reduce){
+  .overlay,.modal,.modal .bullets ul,.modal .bar,.pane-clip,.card-visual,.buble-visual{animation:none !important;opacity:1 !important;transform:none !important;clip-path:none !important;}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <div class="logo">
+          <div class="logo-icon-wrap">
+            <img class="li-bg" src="assets/fintech-pdp2/logo-icon.svg" alt="">
+            <div class="li-photo"><img src="assets/fintech-pdp2/logo-photo.png" alt=""></div>
+          </div>
+          <img class="logo-word" src="assets/fintech-pdp2/logo-word.svg" alt="Ozon Travel">
+        </div>
+        <nav class="top-nav">
+          <span class="tn-item">Авиа</span>
+          <span class="tn-item active">Отели</span>
+          <span class="tn-item">ЖД</span>
+          <span class="tn-item">Туры</span>
+        </nav>
+      </div>
+      <div class="header-right">
+        <div class="pill-group">
+          <span class="pill-item"><img src="assets/fintech-pdp2/ic-entity.svg" alt="">Командировки</span>
+          <span class="pill-item"><img src="assets/fintech-pdp2/ic-plus.svg" alt="">Подключить объект</span>
+        </div>
+        <div class="pill-group">
+          <span class="pill-item"><img src="assets/fintech-pdp2/ic-sale.svg" alt="">Акции</span>
+          <span class="pill-item"><img src="assets/fintech-pdp2/ic-ticket.svg" alt="">Заказы</span>
+          <span class="pill-item"><img src="assets/fintech-pdp2/ic-heart-m.svg" alt="">Избранное</span>
+          <span class="pill-item"><img src="assets/fintech-pdp2/ic-message.svg" alt="">Поддержка</span>
+        </div>
+        <div class="user-area">
+          <div class="user-pill">
+            <span class="miles-badge"><img src="assets/fintech-pdp2/ic-miles-s.svg?v=2" alt="">800</span>
+            <i class="user-sep"></i>
+            <span class="ultra-badge">Ultra</span>
+          </div>
+          <div class="user-avatar"><img src="assets/fintech-pdp2/user.png" alt=""></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="content">
+    <nav class="breadcrumbs">
+      <span class="lnk">Ozon Travel</span>
+      <span class="group"><span class="dot">·</span><span class="lnk">Отели</span></span>
+      <span class="group"><span class="dot">·</span><span class="lnk">Сочи</span></span>
+    </nav>
+
+    <div class="columns">
+      <!-- ======== Left column ======== -->
+      <div class="col-main">
+        <section class="main-card">
+          <div class="gallery">
+            <div class="gallery-big">
+              <img class="big-img" src="assets/fintech-pdp2/photo-big.png" alt="">
+              <div class="gallery-actions">
+                <span class="icon-btn"><img src="assets/fintech-pdp2/ic-heart.svg" alt=""></span>
+                <span class="icon-btn"><img src="assets/fintech-pdp2/ic-share.svg" alt=""></span>
+              </div>
+            </div>
+            <div class="gallery-grid">
+              <div class="g-row">
+                <div class="g-cell"><img src="assets/fintech-pdp2/photo-1.png" alt=""></div>
+                <div class="g-cell"><img src="assets/fintech-pdp2/photo-2.png" alt=""></div>
+              </div>
+              <div class="g-row">
+                <div class="g-cell"><img src="assets/fintech-pdp2/photo-3.png" alt=""></div>
+                <div class="g-cell">
+                  <img src="assets/fintech-pdp2/photo-4.png" alt="">
+                  <div class="g-overlay"></div>
+                  <div class="g-count"><span class="n">52</span><span class="c">фото</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="title-block">
+            <div style="flex:1;min-width:0;">
+              <div class="badges">
+                <span class="badge sale"><span class="b-label">-10%</span></span>
+                <span class="badge purple"><img src="assets/fintech-pdp2/ic-shield.svg" alt=""><span class="b-label">Гарантия заселения</span><img src="assets/fintech-pdp2/ic-chev-s1.svg" alt=""></span>
+                <span class="badge blue"><img src="assets/fintech-pdp2/ic-ozon-circle.svg" alt=""><span class="b-label">Выбор Ozon</span><img src="assets/fintech-pdp2/ic-chev-s2.svg" alt=""></span>
+                <span class="badge purple"><img src="assets/fintech-pdp2/ic-miles.svg" alt=""><span class="b-label">300 миль за отзыв</span><img src="assets/fintech-pdp2/ic-chev-s3.svg" alt=""></span>
+              </div>
+              <h1 class="hotel-name">Отель Ski Inn Hotel Rosa Khutor, 4*</h1>
+              <div class="rating">
+                <span class="rate-badge">4.8</span>
+                <span class="reviews-badge"><img src="assets/fintech-pdp2/ic-dialog.svg" alt="">199 отзывов</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="rooms-card">
+          <div class="rooms-head">
+            <h2>Выберите номер</h2>
+            <div class="rooms-tags">
+              <span class="rtag">Оплата на месте</span>
+              <span class="rtag">Бесплатная отмена</span>
+              <span class="rtag">Завтрак</span>
+              <span class="rtag">Всё включено</span>
+            </div>
+          </div>
+          <div class="rooms-list">
+            <div class="room">
+              <div class="room-media">
+                <div class="room-photo"><img src="assets/fintech-pdp2/room-main.png" alt=""></div>
+                <div class="ugc-row">
+                  <div class="ugc"><img src="assets/fintech-pdp2/ugc-1.png" alt=""></div>
+                  <div class="ugc"><img src="assets/fintech-pdp2/ugc-2.png" alt=""></div>
+                  <div class="ugc"><img src="assets/fintech-pdp2/ugc-3.png" alt=""></div>
+                  <div class="ugc"><img src="assets/fintech-pdp2/ugc-4.png" alt=""></div>
+                  <div class="ugc">
+                    <img src="assets/fintech-pdp2/ugc-5.png" alt="">
+                    <div class="paranja"></div>
+                    <div class="more">+22</div>
+                  </div>
+                </div>
+              </div>
+              <div class="room-info">
+                <div>
+                  <div class="room-title-row">
+                    <h3>Номер стандарт с двуспальной кроватью</h3>
+                    <span class="more-link">Подробнее</span>
+                  </div>
+                  <p class="room-sub">Две односпальные или одна двуспальная кровать</p>
+                </div>
+                <div class="room-tags">
+                  <span class="rbadge"><img src="assets/fintech-pdp2/ic-door.svg" alt="">1 комната</span>
+                  <span class="rbadge"><img src="assets/fintech-pdp2/ic-area.svg" alt="">53м2</span>
+                  <span class="rbadge">Кондиционер</span>
+                  <span class="rbadge">Wi-Fi</span>
+                </div>
+                <div class="tariffs">
+                  <div class="tariff">
+                    <div class="t-lines">
+                      <div class="t-line"><img src="assets/fintech-pdp2/ic-menu.svg" alt="">Без питания</div>
+                      <div class="t-line"><img src="assets/fintech-pdp2/ic-confirmed.svg" alt="">Бесплатная отмена до 1 авг<img src="assets/fintech-pdp2/ic-info.svg" alt=""></div>
+                      <div class="t-line"><img src="assets/fintech-pdp2/ic-wallet.svg" alt="">Оплата сейчас<img src="assets/fintech-pdp2/ic-info.svg" alt=""></div>
+                    </div>
+                    <div class="t-right">
+                      <div class="t-price-col">
+                        <div class="t-price">
+                          <span class="now">49 000 ₽</span>
+                          <span class="old">51 000 ₽<img src="assets/fintech-pdp2/cross-line.svg" alt=""></span>
+                        </div>
+                        <div class="cashback"><span class="cb-text">За 3 802 ₽ и 96</span><img src="assets/fintech-pdp2/ic-stars.svg" alt=""></div>
+                      </div>
+                      <button class="choose-btn" type="button">Выбрать</button>
+                    </div>
+                  </div>
+                  <div class="tariff">
+                    <div class="t-lines">
+                      <div class="t-line"><img src="assets/fintech-pdp2/ic-menu.svg" alt="">Завтрак</div>
+                      <div class="t-line"><img src="assets/fintech-pdp2/ic-confirmed.svg" alt="">Бесплатная отмена до 1 авг<img src="assets/fintech-pdp2/ic-info.svg" alt=""></div>
+                      <div class="t-line"><img src="assets/fintech-pdp2/ic-wallet.svg" alt="">Оплата сейчас<img src="assets/fintech-pdp2/ic-info.svg" alt=""></div>
+                    </div>
+                    <div class="t-right">
+                      <div class="t-price-col">
+                        <div class="t-price">
+                          <span class="now">50 000 ₽</span>
+                          <span class="old">51 200 ₽<img src="assets/fintech-pdp2/cross-line-2.svg" alt=""></span>
+                        </div>
+                        <div class="cashback"><span class="cb-text">За 9 901 ₽ и 59</span><img src="assets/fintech-pdp2/ic-stars.svg" alt=""></div>
+                      </div>
+                      <button class="choose-btn" type="button">Выбрать</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <img class="rooms-line" src="assets/fintech-pdp2/rooms-line.svg" alt="">
+          </div>
+        </section>
+      </div>
+
+      <!-- ======== Right column ======== -->
+      <div class="col-side">
+        <section class="sale-card">
+          <div class="price-row">
+            <div class="price-card-badge"><span class="pfx">от</span><span class="val">14 502 ₽</span></div>
+            <p class="price-note">с кредитной Ozon Картой</p>
+            <span class="price-chev"><img src="assets/fintech-pdp2/chevron-right-s.svg" alt=""></span>
+          </div>
+          <div class="price-nocard"><span class="np">51 000 ₽</span><span class="nn">без Ozon Банка</span></div>
+          <div class="price-action"><img src="assets/fintech-pdp2/ic-info-outline.svg" alt=""><span>Оплатить за 1 ₽</span></div>
+          <div class="sale-cells">
+            <div class="sale-cell"><span>5 – 8 августа, 3 ночи</span><img src="assets/fintech-pdp2/ic-calendar.svg" alt=""></div>
+            <div class="sale-sep"></div>
+            <div class="sale-cell"><span>2 гостя</span><img src="assets/fintech-pdp2/ic-guests.svg" alt=""></div>
+          </div>
+          <button class="a2c" type="button">Выбрать номер</button>
+        </section>
+
+        <div class="fintech">
+          <div class="f-card" data-open="credit" role="button" tabindex="0">
+            <div class="f-text">
+              <div class="f-title">0% до 9 мая</div>
+              <div class="f-sub">Льготный период</div>
+              <img class="f-icon" src="assets/fintech-pdp2/ic-card.svg" alt="">
+            </div>
+            <div class="f-btn f-btn-purple">Оплатить позже</div>
+          </div>
+          <div class="f-card" data-open="installment" role="button" tabindex="0">
+            <div class="f-text">
+              <div class="f-title">От 2 893 ₽ в мес</div>
+              <div class="f-sub">Частями × 6 · 12 · 24</div>
+              <img class="f-icon" src="assets/fintech-pdp2/ic-installment.svg" alt="">
+            </div>
+            <div class="f-btn f-btn-gray">Поделить</div>
+          </div>
+        </div>
+
+        <section class="map-card">
+          <div class="map-view">
+            <img class="map-img" src="assets/fintech-pdp2/map.png" alt="">
+            <img class="map-pin" src="assets/fintech-pdp2/ic-pin.svg" alt="">
+            <span class="map-badge">Посмотреть на карте</span>
+          </div>
+          <div class="map-info">
+            <div class="map-addr"><span>Лиговский 54, Сочи</span><img src="assets/fintech-pdp2/ic-copy.svg" alt=""></div>
+            <div class="map-lines">
+              <div class="map-line"><img src="assets/fintech-pdp2/ic-finish.svg" alt=""><span>Центр города</span><b>500 м</b></div>
+              <div class="map-line"><img src="assets/fintech-pdp2/ic-plane.svg" alt=""><span>Аэропорт</span><b>12 км</b></div>
+              <div class="map-line"><img src="assets/fintech-pdp2/ic-rail.svg" alt=""><span>Белорусский вокзал</span><b>600 м</b></div>
+            </div>
+          </div>
+        </section>
+
+        <div class="reviews">
+          <span class="r-t">Отзывы об отеле&nbsp;<b>199</b></span>
+          <span class="r-right">
+            <span class="r-badge">4.8</span>
+            <img src="assets/fintech-pdp2/ic-chevron-m.svg" alt="">
+          </span>
+        </div>
+        <div class="side-tab"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ======== Modal ======== -->
+<div class="overlay" id="overlay" hidden>
+  <div class="modal" id="modal" data-state="credit" role="dialog" aria-modal="true">
+    <button class="modal-close" id="modalClose" type="button" aria-label="Закрыть">
+      <img src="assets/fintech-pdp2/ic-cross.svg" alt="">
+    </button>
+    <h2 class="modal-title">Оплачивайте позже</h2>
+    <div class="modal-tabs">
+      <button class="mtab" data-tab="credit" type="button">Кредитная карта</button>
+      <button class="mtab" data-tab="installment" type="button">Рассрочка</button>
+    </div>
+    <div class="modal-body">
+      <!-- credit pane -->
+      <div class="progress-pane pane-credit">
+        <div class="p-box">
+          <p class="p-title">Льготный период до 30 августа</p>
+          <div class="p-scheme">
+            <div class="p-col today">
+              <i class="bar green"></i>
+              <div class="p-labels"><span class="p-num">0 ₽</span><span class="p-cap">Сегодня</span></div>
+            </div>
+            <div class="p-col after">
+              <div class="bars"><i class="bar gray"></i></div>
+              <div class="p-labels"><span class="p-num">14 502 ₽</span><span class="p-cap">С 30 августа</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- installment pane -->
+      <div class="progress-pane pane-inst">
+        <div class="p-box">
+          <p class="p-title">Оплата частями на 6 месяцев</p>
+          <div class="p-scheme">
+            <div class="p-col today">
+              <i class="bar green"></i>
+              <div class="p-labels"><span class="p-num">0 ₽</span><span class="p-cap">Сегодня</span></div>
+            </div>
+            <div class="p-col after">
+              <div class="bars">
+                <i class="bar gray"></i><i class="bar gray"></i><i class="bar gray"></i>
+                <i class="bar gray"></i><i class="bar gray"></i><i class="bar gray"></i>
+              </div>
+              <div class="p-labels"><span class="p-num">2 893 ₽ × 6 мес</span><span class="p-cap">С 30 августа, доплата ~500 ₽ в месяц</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bullets-wrap">
+        <div class="bullets">
+          <ul><li>Цены ещё ниже</li></ul>
+          <ul><li>Онлайн-оформление от 1 мин</li></ul>
+        </div>
+        <div class="pane-clip pane-credit">
+          <div class="card-visual">
+            <div class="cv-a"><div class="cv-a-inner"><img src="assets/fintech-pdp2/card-small.png" alt=""></div></div>
+            <div class="cv-b"><div class="cv-b-inner"><img src="assets/fintech-pdp2/card-big.png" alt=""></div></div>
+          </div>
+        </div>
+        <div class="pane-clip pane-inst">
+          <div class="buble-visual">
+            <div class="bv-box"><div class="bv-inner"><img src="assets/fintech-pdp2/buble.png" alt=""></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="modal-cta cta-credit pane-credit" type="button">Оформить кредитную карту</button>
+    <button class="modal-cta cta-inst pane-inst" type="button">Оформить рассрочку</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var overlay = document.getElementById('overlay');
+  var modal = document.getElementById('modal');
+
+  function openModal(state){
+    modal.dataset.state = state;
+    overlay.hidden = false;
+    document.documentElement.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    overlay.hidden = true;
+    document.documentElement.style.overflow = '';
+  }
+
+  document.querySelectorAll('[data-open]').forEach(function(el){
+    el.addEventListener('click', function(){ openModal(el.dataset.open); });
+    el.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openModal(el.dataset.open); }
+    });
+  });
+
+  document.querySelectorAll('.mtab').forEach(function(tab){
+    tab.addEventListener('click', function(){
+      modal.dataset.state = tab.dataset.tab;
+    });
+  });
+
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  overlay.addEventListener('click', function(e){ if(e.target === overlay) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  function syncTabs(){ /* reflect state on tab buttons */ }
+  new MutationObserver(syncTabs).observe(modal, {attributes:true, attributeFilter:['data-state']});
+  var style = document.createElement('style');
+  style.textContent = '.modal[data-state="credit"] .mtab[data-tab="credit"],.modal[data-state="installment"] .mtab[data-tab="installment"]{background:#070707;color:#f5f7fa;}';
+  document.head.appendChild(style);
+})();
+</script>
+</body>
+</html>
